@@ -102,11 +102,7 @@ report.
 ![Real-time hardware
 implementation](Circuit-Images/hardware-implementation.jpg)
 
-## Project Demonstration
 
-Add your demonstration video link here:
-
-**Video:** \[Add YouTube or Google Drive link\]
 
 ## Project Report
 
